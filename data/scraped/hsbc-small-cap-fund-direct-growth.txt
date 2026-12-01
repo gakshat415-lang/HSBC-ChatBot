@@ -1,11 +1,11 @@
 Fund Name: HSBC Small Cap Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-small-cap-fund-direct-growth
-Scrape Date: 2026-11-30
+Scrape Date: 2026-12-01
 
 Category: Equity - Small Cap
 Risk Level: Very High
 
-NAV: ₹101.9804 (as of 27-Nov-2026)
+NAV: ₹103.121 (as of 30-Nov-2026)
 
 Expense Ratio: 0.76%
 Exit Load: Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
