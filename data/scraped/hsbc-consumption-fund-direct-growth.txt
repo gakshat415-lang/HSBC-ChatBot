@@ -1,11 +1,11 @@
 Fund Name: HSBC Consumption Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-consumption-fund-direct-growth
-Scrape Date: 2026-12-04
+Scrape Date: 2026-12-05
 
 Category: Equity - Thematic
 Risk Level: Very High
 
-NAV: ₹16.5147 (as of 03-Dec-2026)
+NAV: ₹16.3941 (as of 04-Dec-2026)
 
 Expense Ratio: 0.85%
 Exit Load: Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 90 days.

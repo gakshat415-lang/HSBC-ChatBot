@@ -1,11 +1,11 @@
 Fund Name: HSBC Credit Risk Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-credit-risk-fund-direct-growth
-Scrape Date: 2026-12-04
+Scrape Date: 2026-12-05
 
 Category: Debt - Credit Risk
 Risk Level: Moderate
 
-NAV: ₹38.1061 (as of 03-Dec-2026)
+NAV: ₹38.1089 (as of 04-Dec-2026)
 
 Expense Ratio: 0.84%
 Exit Load: Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 Year.

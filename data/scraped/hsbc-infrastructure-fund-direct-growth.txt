@@ -1,11 +1,11 @@
 Fund Name: HSBC Infrastructure Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-infrastructure-fund-direct-growth
-Scrape Date: 2026-12-04
+Scrape Date: 2026-12-05
 
 Category: Equity - Thematic
 Risk Level: Very High
 
-NAV: ₹57.1756 (as of 03-Dec-2026)
+NAV: ₹56.8006 (as of 04-Dec-2026)
 
 Expense Ratio: 1.1%
 Exit Load: Exit load for units in excess of 10% of the investment, 1% will be charged for redemption within 90 days.
