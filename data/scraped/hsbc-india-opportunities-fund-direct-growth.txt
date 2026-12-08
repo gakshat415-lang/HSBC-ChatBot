@@ -1,13 +1,13 @@
 Fund Name: HSBC Flexi Cap Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-india-opportunities-fund-direct-growth
-Scrape Date: 2026-12-07
+Scrape Date: 2026-12-08
 
 Category: Equity - Flexi Cap
 Risk Level: Moderately High Riskometer
 
-NAV: ₹270.6782 (as of 04-Dec-2026)
+NAV: ₹272.7224 (as of 07-Dec-2026)
 
-Expense Ratio: 1.25%
+Expense Ratio: 1.24%
 Exit Load: Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
 Minimum SIP: ₹500
 Minimum Lumpsum: ₹5000
