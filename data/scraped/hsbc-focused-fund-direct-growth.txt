@@ -1,11 +1,11 @@
 Fund Name: HSBC Focused Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-focused-fund-direct-growth
-Scrape Date: 2026-12-10
+Scrape Date: 2026-12-11
 
 Category: Equity - Focused
 Risk Level: Moderately High
 
-NAV: ₹31.0336 (as of 09-Dec-2026)
+NAV: ₹30.9149 (as of 10-Dec-2026)
 
 Expense Ratio: 1.07%
 Exit Load: Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
@@ -13,20 +13,20 @@ Minimum SIP: ₹500
 Minimum Lumpsum: ₹5000
 Benchmark: NIFTY 500 Total Return Index
 Fund Manager: N/A, N/A, N/A
-AUM: ₹1688.47 Cr
+AUM: ₹1876.65 Cr
 Launch Date: 22-Jul-2020
 
 Investment Objective:
 The Scheme seeks long term capital growth through investments in a concentrated portfolio of equity & equity related instruments of up to 30 companies across market capitalization.
 
 Top Holdings:
-1. ICICI Bank Ltd - 8.53%
-2. Repo - 7.24%
-3. HDFC Bank Ltd - 6.56%
-4. Multi Commodity Exchange Of India Ltd - 4.25%
-5. TVS Motor Company Ltd - 4.22%
-6. Reliance Industries Ltd - 4.14%
-7. Zomato Ltd - 4.07%
-8. Shadowfax Technologies Ltd. - 4.03%
-9. Blue Star Ltd - 3.86%
-10. Shriram Transport Finance Company Ltd - 3.78%
+1. HDFC Bank Ltd - 9.32%
+2. ICICI Bank Ltd - 9.25%
+3. Multi Commodity Exchange Of India Ltd - 4.92%
+4. TVS Motor Company Ltd - 4.18%
+5. Shadowfax Technologies Ltd. - 4.14%
+6. Zomato Ltd - 4.07%
+7. Shriram Transport Finance Company Ltd - 3.88%
+8. Blue Star Ltd - 3.74%
+9. Reliance Industries Ltd - 3.69%
+10. GE T&D India Ltd - 3.54%

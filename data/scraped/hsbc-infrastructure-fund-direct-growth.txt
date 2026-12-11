@@ -1,11 +1,11 @@
 Fund Name: HSBC Infrastructure Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-infrastructure-fund-direct-growth
-Scrape Date: 2026-12-10
+Scrape Date: 2026-12-11
 
 Category: Equity - Thematic
 Risk Level: Very High
 
-NAV: ₹56.7561 (as of 09-Dec-2026)
+NAV: ₹56.433 (as of 10-Dec-2026)
 
 Expense Ratio: 1.1%
 Exit Load: Exit load for units in excess of 10% of the investment, 1% will be charged for redemption within 90 days.
@@ -13,20 +13,20 @@ Minimum SIP: ₹500
 Minimum Lumpsum: ₹5000
 Benchmark: NIFTY Infrastructure Total Return Index
 Fund Manager: N/A, N/A, N/A, N/A
-AUM: ₹2260.89 Cr
+AUM: ₹2385.25 Cr
 Launch Date: 01-Jan-2013
 
 Investment Objective:
 The scheme endeavours to generate capital appreciation by investing primarily in companies that are engaged in the area of infrastructure. The fund would select fundamentally sound companies, having potential to deliver superior earning growth in long run.
 
 Top Holdings:
-1. NTPC Ltd - 7.92%
-2. Bharti Airtel Ltd - 7.64%
-3. Larsen & Toubro Ltd - 7.57%
-4. Bharat Electronics Ltd - 5.81%
-5. Reliance Industries Ltd - 4.57%
-6. MTAR Technologies Ltd - 4.31%
-7. Interglobe Aviation Ltd - 4.22%
-8. Ultratech Cement Ltd - 3.86%
-9. Hindustan Aeronautics Ltd - 3.86%
-10. Kirloskar Oil Engines Ltd - 2.95%
+1. NTPC Ltd - 7.96%
+2. Bharti Airtel Ltd - 7.87%
+3. Larsen & Toubro Ltd - 7.78%
+4. Bharat Electronics Ltd - 6.11%
+5. Reliance Industries Ltd - 5.15%
+6. Interglobe Aviation Ltd - 4.62%
+7. Ultratech Cement Ltd - 4.24%
+8. Repo - 4.12%
+9. Hindustan Aeronautics Ltd - 3.97%
+10. MTAR Technologies Ltd - 3.51%

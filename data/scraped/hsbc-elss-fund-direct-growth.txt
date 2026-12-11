@@ -1,11 +1,11 @@
 Fund Name: HSBC ELSS Tax Saver Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-elss-fund-direct-growth
-Scrape Date: 2026-12-10
+Scrape Date: 2026-12-11
 
 Category: Equity - ELSS
 Risk Level: Very High
 
-NAV: ₹162.3195 (as of 09-Dec-2026)
+NAV: ₹161.2044 (as of 10-Dec-2026)
 
 Expense Ratio: 1.19%
 Exit Load: Nil
@@ -13,20 +13,20 @@ Minimum SIP: ₹500
 Minimum Lumpsum: ₹500
 Benchmark: NIFTY 500 Total Return Index
 Fund Manager: N/A, N/A, N/A
-AUM: ₹3843.47 Cr
+AUM: ₹4220.97 Cr
 Launch Date: 01-Jan-2013
 
 Investment Objective:
 The scheme aims to generate long-term capital growth from a diversified portfolio of predominantly equity and equity-related securities.
 
 Top Holdings:
-1. ICICI Bank Ltd - 4.2%
-2. Avalon Technologies Ltd. - 4.16%
-3. HDFC Bank Ltd - 3.37%
-4. Reliance Industries Ltd - 2.88%
-5. Zomato Ltd - 2.82%
-6. Pearl Global Industries Ltd - 2.69%
-7. Karur Vysya Bank Ltd - 2.4%
-8. Bharti Airtel Ltd - 2.4%
-9. Larsen & Toubro Ltd - 2.35%
-10. Infosys Ltd - 2.21%
+1. ICICI Bank Ltd - 4.61%
+2. HDFC Bank Ltd - 3.87%
+3. Avalon Technologies Ltd. - 3.66%
+4. Pearl Global Industries Ltd - 3.13%
+5. Reliance Industries Ltd - 3.12%
+6. Zomato Ltd - 2.85%
+7. Bharti Airtel Ltd - 2.37%
+8. Larsen & Toubro Ltd - 2.32%
+9. GE T&D India Ltd - 2.2%
+10. Karur Vysya Bank Ltd - 2.16%

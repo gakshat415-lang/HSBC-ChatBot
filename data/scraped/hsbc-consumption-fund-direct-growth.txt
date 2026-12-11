@@ -1,32 +1,32 @@
 Fund Name: HSBC Consumption Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-consumption-fund-direct-growth
-Scrape Date: 2026-12-10
+Scrape Date: 2026-12-11
 
 Category: Equity - Thematic
 Risk Level: Very High
 
-NAV: ₹16.5773 (as of 09-Dec-2026)
+NAV: ₹16.5414 (as of 10-Dec-2026)
 
-Expense Ratio: 0.84%
+Expense Ratio: 0.85%
 Exit Load: Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 90 days.
 Minimum SIP: ₹500
 Minimum Lumpsum: ₹5000
 Benchmark: NIFTY India Consumption Total Return Index
 Fund Manager: N/A, N/A, N/A
-AUM: ₹1629.67 Cr
+AUM: ₹1815.67 Cr
 Launch Date: 31-Aug-2023
 
 Investment Objective:
 The scheme seeks to generate long-term capital growth from an actively managed portfolio of equity and equity related securities of companies engaged in or expected to benefi t from consumption and consumption related activities.
 
 Top Holdings:
-1. Zomato Ltd - 7.83%
-2. Bharti Airtel Ltd - 5.26%
-3. Radico Khaitan Ltd - 4.86%
-4. Titan Company Ltd - 4.26%
-5. Ather Energy Ltd. - 4.17%
-6. Maruti Suzuki India Ltd - 4.08%
-7. TVS Motor Company Ltd - 3.4%
-8. Milky Mist Dairy Food Ltd. - 3.39%
-9. Varun Beverages Ltd - 3.08%
-10. Global Health Ltd - 3%
+1. Zomato Ltd - 7.8%
+2. Bharti Airtel Ltd - 5.14%
+3. Radico Khaitan Ltd - 5.14%
+4. Maruti Suzuki India Ltd - 4.46%
+5. Ather Energy Ltd. - 4.27%
+6. Titan Company Ltd - 4.06%
+7. Milky Mist Dairy Food Ltd. - 3.59%
+8. TVS Motor Company Ltd - 3.35%
+9. Mahindra & Mahindra Ltd - 3.21%
+10. Varun Beverages Ltd - 3.1%

@@ -1,11 +1,11 @@
 Fund Name: HSBC Flexi Cap Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-india-opportunities-fund-direct-growth
-Scrape Date: 2026-12-10
+Scrape Date: 2026-12-11
 
 Category: Equity - Flexi Cap
 Risk Level: Moderately High Riskometer
 
-NAV: ₹274.413 (as of 09-Dec-2026)
+NAV: ₹272.4836 (as of 10-Dec-2026)
 
 Expense Ratio: 1.24%
 Exit Load: Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
@@ -13,20 +13,20 @@ Minimum SIP: ₹500
 Minimum Lumpsum: ₹5000
 Benchmark: NIFTY 500 Total Return Index
 Fund Manager: N/A, N/A, N/A
-AUM: ₹5610.75 Cr
+AUM: ₹6166.09 Cr
 Launch Date: 01-Jan-2013
 
 Investment Objective:
 The scheme aims to invest across all market capitalisations including large, mid and small cap stocks. It will mainly focus on mid-cap companies, which have the potential to become large-caps over time. Though the fund will basically invest in equities, it may move some portion of its assets (up to 50 per cent) into debt and money market instruments, in case equity market tanks.
 
 Top Holdings:
-1. ICICI Bank Ltd - 4.21%
-2. Kotak Mahindra Bank Ltd - 2.52%
-3. Reliance Industries Ltd - 2.48%
-4. Coforge Ltd - 2.34%
-5. Bharti Airtel Ltd - 2.06%
-6. The Karnataka Bank Ltd - 2.06%
-7. TD Power Systems Ltd - 1.95%
-8. Samvardhana Motherson International Ltd - 1.87%
-9. Zomato Ltd - 1.76%
-10. MTAR Technologies Ltd - 1.72%
+1. ICICI Bank Ltd - 4.62%
+2. Reliance Industries Ltd - 2.68%
+3. Kotak Mahindra Bank Ltd - 2.22%
+4. Coforge Ltd - 2.18%
+5. Axis Bank Ltd - 2.14%
+6. Bharti Airtel Ltd - 2.04%
+7. Samvardhana Motherson International Ltd - 1.88%
+8. State Bank of India - 1.81%
+9. Radico Khaitan Ltd - 1.78%
+10. Zomato Ltd - 1.78%
