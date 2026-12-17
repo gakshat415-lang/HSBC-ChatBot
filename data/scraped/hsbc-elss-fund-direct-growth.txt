@@ -1,11 +1,11 @@
 Fund Name: HSBC ELSS Tax Saver Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-elss-fund-direct-growth
-Scrape Date: 2026-12-16
+Scrape Date: 2026-12-17
 
 Category: Equity - ELSS
 Risk Level: Very High
 
-NAV: ₹161.7705 (as of 15-Dec-2026)
+NAV: ₹160.8359 (as of 16-Dec-2026)
 
 Expense Ratio: 1.19%
 Exit Load: Nil
