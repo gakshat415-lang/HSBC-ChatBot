@@ -1,13 +1,13 @@
 Fund Name: HSBC Multi Cap Fund Direct Growth
 Source URL: https://groww.in/mutual-funds/hsbc-multi-cap-fund-direct-growth
-Scrape Date: 2026-12-21
+Scrape Date: 2026-12-22
 
 Category: Equity - Multi Cap
 Risk Level: Very High
 
-NAV: ₹22.1172 (as of 18-Dec-2026)
+NAV: ₹21.9252 (as of 21-Dec-2026)
 
-Expense Ratio: 0.79%
+Expense Ratio: 0.78%
 Exit Load: Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
 Minimum SIP: ₹500
 Minimum Lumpsum: ₹5000
